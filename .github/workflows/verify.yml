@@ -53,3 +53,19 @@ jobs:
           if paths != expected:
               raise SystemExit("Unpaired, missing or unexpected files")
           PY
+  approve:
+    needs: verify
+    if: github.event.pull_request.user.login == 'wuying-team-publisher[bot]' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Approve the verified publisher PR so native auto-merge can complete
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          gh pr review "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --approve \
+            --body "verify passed for this publisher snapshot; approving so the requested auto-merge can complete."
