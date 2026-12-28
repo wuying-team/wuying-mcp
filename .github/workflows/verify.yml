@@ -1,0 +1,55 @@
+# Generated from the approved publication rules. Do not edit by hand.
+name: Guide
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify publisher, base and proposed public tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLIC_POLICY: '{"required": [".github/workflows/verify.yml", "README.en.md", "README.md", "docs/images/badge-enterprise-en-dark.jpg", "docs/images/badge-enterprise-en.jpg", "docs/images/badge-enterprise-zh-dark.jpg", "docs/images/badge-enterprise-zh.jpg", "docs/images/badge-oauth-en-dark.jpg", "docs/images/badge-oauth-en.jpg", "docs/images/badge-oauth-zh-dark.jpg", "docs/images/badge-oauth-zh.jpg", "docs/images/badge-personal-en-dark.jpg", "docs/images/badge-personal-en.jpg", "docs/images/badge-personal-zh-dark.jpg", "docs/images/badge-personal-zh.jpg", "docs/images/badge-token-en-dark.jpg", "docs/images/badge-token-en.jpg", "docs/images/badge-token-zh-dark.jpg", "docs/images/badge-token-zh.jpg", "docs/images/badge-transport-dark.jpg", "docs/images/badge-transport.jpg", "docs/images/client-claude-dark.jpg", "docs/images/client-claude.jpg", "docs/images/client-codex-dark.jpg", "docs/images/client-codex.jpg", "docs/images/client-manual-en-dark.jpg", "docs/images/client-manual-en.jpg", "docs/images/client-manual-zh-dark.jpg", "docs/images/client-manual-zh.jpg", "docs/images/client-qoder-dark.jpg", "docs/images/client-qoder.jpg", "docs/images/client-qwen-en-dark.jpg", "docs/images/client-qwen-en.jpg", "docs/images/client-qwen-zh-dark.jpg", "docs/images/client-qwen-zh.jpg", "docs/images/client-workbuddy-dark.jpg", "docs/images/client-workbuddy.jpg", "docs/images/hero-en.jpg", "docs/images/hero-zh.jpg", "docs/images/oauth-edition.jpg", "docs/images/oauth-resources.jpg"], "pairs": [["docs/zh-CN/", "docs/en/"]], "filename": "[\\w-][\\w.-]*\\.md", "blocked": []}'
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = wuying-team/wuying-mcp
+          jq -e '.pull_request |
+            .user.login == "wuying-team-publisher[bot]" and .user.type == "Bot" and
+            .head.repo.full_name == "wuying-team/wuying-mcp" and
+            .base.ref == "main" and .commits == 1' "$GITHUB_EVENT_PATH"
+          head="$(jq -r '.pull_request.head.sha' "$GITHUB_EVENT_PATH")"
+          base="$(jq -r '.pull_request.base.sha' "$GITHUB_EVENT_PATH")"
+          commit="$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$head")"
+          tree="$(jq -r '.tree.sha' <<<"$commit")"
+          test "$GITHUB_HEAD_REF" = "publish/$tree"
+          jq -e --arg base "$base" '[.parents[].sha] == [$base]' <<<"$commit"
+          gh api "repos/$GITHUB_REPOSITORY/git/trees/$tree?recursive=1" > "$RUNNER_TEMP/guide-tree.json"
+          python3 -I - "$RUNNER_TEMP/guide-tree.json" <<'PY'
+          import hashlib, json, os, re, sys
+          with open(sys.argv[1], encoding="utf-8") as data:
+              tree = json.load(data)
+          policy = json.loads(os.environ["PUBLIC_POLICY"])
+          if tree.get("truncated") is not False:
+              raise SystemExit("Incomplete tree")
+          files = [item for item in tree["tree"] if item["type"] != "tree"]
+          if any(item["type"] != "blob" or item["mode"] != "100644" for item in files):
+              raise SystemExit("Expected regular non-executable files")
+          paths = {item["path"] for item in files}
+          if len({path.casefold() for path in paths}) != len(files):
+              raise SystemExit("Duplicate file path")
+          if any(hashlib.sha256(path.encode()).hexdigest() in policy["blocked"] for path in paths):
+              raise SystemExit("Excluded file")
+          expected = set(policy["required"])
+          for left, right in policy["pairs"]:
+              topics = {path.removeprefix(left) for path in paths - expected if path.startswith(left)}
+              if not topics or not all(re.fullmatch(policy["filename"], name) for name in topics):
+                  raise SystemExit("Invalid guide filename or empty language directory")
+              for name in topics:
+                  expected.update((left + name, right + name))
+          if paths != expected:
+              raise SystemExit("Unpaired, missing or unexpected files")
+          PY
