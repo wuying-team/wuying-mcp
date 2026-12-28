@@ -1,13 +1,5 @@
 # <a name="top"></a>Wuying Cloud Computer MCP
 
-<p align="center">
-  <a href="#manual"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-transport-dark.jpg" width="145" height="20"><img src="docs/images/badge-transport.jpg" width="145" height="20" alt="MCP · Streamable HTTP"></picture></a>
-  <a href="#oauth"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-oauth-en-dark.jpg" width="92" height="20"><img src="docs/images/badge-oauth-en.jpg" width="92" height="20" alt="Authentication · OAuth"></picture></a>
-  <a href="#token"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-token-en-dark.jpg" width="147" height="20"><img src="docs/images/badge-token-en.jpg" width="147" height="20" alt="Enterprise only · Static token"></picture></a>
-  <a href="https://help.aliyun.com/en/edsp/alibaba-cloud-workspace-individual-edition-mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-personal-en-dark.jpg" width="103" height="20"><img src="docs/images/badge-personal-en.jpg" width="103" height="20" alt="Personal Edition MCP access guide"></picture></a>
-  <a href="https://help.aliyun.com/en/wuying-workspace/mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-enterprise-en-dark.jpg" width="115" height="20"><img src="docs/images/badge-enterprise-en.jpg" width="115" height="20" alt="Enterprise Edition MCP access guide"></picture></a>
-</p>
-
 ![Wuying Cloud Computer MCP | Use an authorized cloud computer from your AI chat](docs/images/hero-en.jpg)
 
 <p align="center">
@@ -17,6 +9,14 @@
   <a href="#codex-cli"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-codex-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex.jpg" width="15%"><img src="docs/images/client-codex.jpg" width="128" alt="Codex CLI setup command"></picture></a>
   <a href="#claude-code"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-claude-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude.jpg" width="15%"><img src="docs/images/client-claude.jpg" width="128" alt="Claude Code setup command"></picture></a>
   <a href="#manual"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-en-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-en-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-manual-en-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-en.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-en.jpg" width="15%"><img src="docs/images/client-manual-en.jpg" width="128" alt="Set up a remote MCP server manually"></picture></a>
+</p>
+
+<p align="center">
+  <a href="#manual"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-transport-dark.jpg" width="145" height="20"><img src="docs/images/badge-transport.jpg" width="145" height="20" alt="MCP · Streamable HTTP"></picture></a>
+  <a href="#oauth"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-oauth-en-dark.jpg" width="92" height="20"><img src="docs/images/badge-oauth-en.jpg" width="92" height="20" alt="Authentication · OAuth"></picture></a>
+  <a href="#token"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-token-en-dark.jpg" width="147" height="20"><img src="docs/images/badge-token-en.jpg" width="147" height="20" alt="Enterprise only · Static token"></picture></a>
+  <a href="https://help.aliyun.com/en/edsp/alibaba-cloud-workspace-individual-edition-mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-personal-en-dark.jpg" width="103" height="20"><img src="docs/images/badge-personal-en.jpg" width="103" height="20" alt="Personal Edition MCP access guide"></picture></a>
+  <a href="https://help.aliyun.com/en/wuying-workspace/mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-enterprise-en-dark.jpg" width="115" height="20"><img src="docs/images/badge-enterprise-en.jpg" width="115" height="20" alt="Enterprise Edition MCP access guide"></picture></a>
 </p>
 
 <p align="center">
