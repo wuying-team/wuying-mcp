@@ -62,7 +62,7 @@ Choose one option in your [AI client](clients.md), then select **Authorize**. Th
 
 Choose the site for your account, **China** (中国站) or **International** (国际站). Select your edition, then **Sign in and authorize** (登录并授权).
 
-![OAuth sign-in page with a site selector, Personal and Enterprise options, and a sign-in button](../images/oauth-edition.jpg)
+![OAuth sign-in page with a site selector, Personal and Enterprise options, and a sign-in button](https://img.alicdn.com/imgextra/i4/O1CN01hS5I0VeIOuJ3ZYPc_!!6000000007149-0-tps-1760-1012.jpg)
 
 - **Personal Edition** (个人版): China site only. Sign in by QR code or SMS using the account that purchased the computer.
 - **Enterprise Edition** (企业版): Follow your organization's sign-in instructions. For a convenience account, enter your organization ID and account details when prompted.
@@ -74,7 +74,7 @@ Check the account at the top. If it's incorrect, select **Switch account** (更�
 > [!WARNING]
 > **Allow access to all computers** (允许连接全部云电脑) includes all current computers and future purchases. If you only need one, select it individually.
 
-![Resource picker showing one selected computer at the lower left and the option to connect all computers unchecked](../images/oauth-resources.jpg)
+![Resource picker showing one selected computer at the lower left and the option to connect all computers unchecked](https://img.alicdn.com/imgextra/i1/O1CN01zKkN6in29UB3ZYPA_!!6000000004014-0-tps-1760-984.jpg)
 
 1. Search by name or ID and select the computer you need. The lower left of the screenshot shows one selection (已选 1 项).
 2. Check the requesting app, review the permissions on the right, and confirm the selection count. Select **Authorize selected resources** (授权所选资源) and follow the prompt back to your client.
