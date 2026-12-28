@@ -1,77 +1,22 @@
-# <a name="top"></a>![无影云电脑 MCP｜让 AI 助手操作你授权的云电脑](docs/images/hero-zh.jpg)
+# <a name="top"></a>无影云电脑 MCP
 
 <p align="center">
-  <a href="#qoder"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qoder-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qoder-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-qoder-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qoder.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qoder.jpg" width="15%">
-    <img src="docs/images/client-qoder.jpg" width="128" alt="Qoder 接入步骤">
-  </picture></a>
-  <a href="#workbuddy"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-workbuddy-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-workbuddy-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-workbuddy-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-workbuddy.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-workbuddy.jpg" width="15%">
-    <img src="docs/images/client-workbuddy.jpg" width="128" alt="WorkBuddy 接入步骤">
-  </picture></a>
-  <a href="#qwenwork"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qwen-zh-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qwen-zh-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-qwen-zh-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qwen-zh.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qwen-zh.jpg" width="15%">
-    <img src="docs/images/client-qwen-zh.jpg" width="128" alt="千问办公接入步骤">
-  </picture></a>
-  <a href="#codex-cli"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-codex-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex.jpg" width="15%">
-    <img src="docs/images/client-codex.jpg" width="128" alt="Codex CLI 接入命令">
-  </picture></a>
-  <a href="#claude-code"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-claude-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude.jpg" width="15%">
-    <img src="docs/images/client-claude.jpg" width="128" alt="Claude Code 接入命令">
-  </picture></a>
-  <a href="#manual"><picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-zh-dark.jpg" width="25%">
-    <source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-zh-dark.jpg" width="15%">
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/client-manual-zh-dark.jpg" width="128">
-    <source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-zh.jpg" width="25%">
-    <source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-zh.jpg" width="15%">
-    <img src="docs/images/client-manual-zh.jpg" width="128" alt="手动配置远程 MCP 服务">
-  </picture></a>
+  <a href="#manual"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-transport-dark.jpg" width="145" height="20"><img src="docs/images/badge-transport.jpg" width="145" height="20" alt="MCP · Streamable HTTP"></picture></a>
+  <a href="#oauth"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-oauth-zh-dark.jpg" width="90" height="20"><img src="docs/images/badge-oauth-zh.jpg" width="90" height="20" alt="认证 · OAuth"></picture></a>
+  <a href="#token"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-token-zh-dark.jpg" width="136" height="20"><img src="docs/images/badge-token-zh.jpg" width="136" height="20" alt="仅企业版 · 静态 Token"></picture></a>
+  <a href="https://help.aliyun.com/zh/edsp/alibaba-cloud-workspace-individual-edition-mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-personal-zh-dark.jpg" width="90" height="20"><img src="docs/images/badge-personal-zh.jpg" width="90" height="20" alt="个人版 MCP 接入文档"></picture></a>
+  <a href="https://help.aliyun.com/zh/wuying-workspace/mcp-service-access"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-enterprise-zh-dark.jpg" width="90" height="20"><img src="docs/images/badge-enterprise-zh.jpg" width="90" height="20" alt="企业版 MCP 接入文档"></picture></a>
 </p>
 
+![无影云电脑 MCP｜让 AI 助手操作你授权的云电脑](docs/images/hero-zh.jpg)
+
 <p align="center">
-  <a href="#manual"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-transport-dark.jpg" width="145" height="20">
-    <img src="docs/images/badge-transport.jpg" width="145" height="20" vspace="2" hspace="1" alt="MCP · Streamable HTTP">
-  </picture></a>
-  <a href="#oauth"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-oauth-zh-dark.jpg" width="90" height="20">
-    <img src="docs/images/badge-oauth-zh.jpg" width="90" height="20" vspace="2" hspace="1" alt="认证 · OAuth">
-  </picture></a>
-  <a href="#token"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-token-zh-dark.jpg" width="136" height="20">
-    <img src="docs/images/badge-token-zh.jpg" width="136" height="20" vspace="2" hspace="1" alt="仅企业版 · 静态 Token">
-  </picture></a>
-  <a href="https://help.aliyun.com/zh/edsp/alibaba-cloud-workspace-individual-edition-mcp-service-access"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-personal-zh-dark.jpg" width="90" height="20">
-    <img src="docs/images/badge-personal-zh.jpg" width="90" height="20" vspace="2" hspace="1" alt="个人版 MCP 接入文档">
-  </picture></a>
-  <a href="https://help.aliyun.com/zh/wuying-workspace/mcp-service-access"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/badge-enterprise-zh-dark.jpg" width="90" height="20">
-    <img src="docs/images/badge-enterprise-zh.jpg" width="90" height="20" vspace="2" hspace="1" alt="企业版 MCP 接入文档">
-  </picture></a>
+  <a href="#qoder"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qoder-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qoder-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-qoder-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qoder.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qoder.jpg" width="15%"><img src="docs/images/client-qoder.jpg" width="128" alt="Qoder 接入步骤"></picture></a>
+  <a href="#workbuddy"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-workbuddy-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-workbuddy-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-workbuddy-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-workbuddy.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-workbuddy.jpg" width="15%"><img src="docs/images/client-workbuddy.jpg" width="128" alt="WorkBuddy 接入步骤"></picture></a>
+  <a href="#qwenwork"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qwen-zh-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qwen-zh-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-qwen-zh-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-qwen-zh.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-qwen-zh.jpg" width="15%"><img src="docs/images/client-qwen-zh.jpg" width="128" alt="千问办公接入步骤"></picture></a>
+  <a href="#codex-cli"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-codex-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-codex.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-codex.jpg" width="15%"><img src="docs/images/client-codex.jpg" width="128" alt="Codex CLI 接入命令"></picture></a>
+  <a href="#claude-code"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-claude-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-claude.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-claude.jpg" width="15%"><img src="docs/images/client-claude.jpg" width="128" alt="Claude Code 接入命令"></picture></a>
+  <a href="#manual"><picture><source media="(prefers-color-scheme: dark) and (min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-zh-dark.jpg" width="25%"><source media="(prefers-color-scheme: dark) and (min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-zh-dark.jpg" width="15%"><source media="(prefers-color-scheme: dark)" srcset="docs/images/client-manual-zh-dark.jpg" width="128"><source media="(min-width: 520px) and (max-width: 699px)" srcset="docs/images/client-manual-zh.jpg" width="25%"><source media="(min-width: 700px) and (max-width: 849px)" srcset="docs/images/client-manual-zh.jpg" width="15%"><img src="docs/images/client-manual-zh.jpg" width="128" alt="手动配置远程 MCP 服务"></picture></a>
 </p>
 
 <p align="center">
